@@ -1,0 +1,38 @@
+{
+ "cutie_query_encoder_r50_l1-3": {
+  "macs": 27092828160,
+  "flop": 54185656320,
+  "params": 8543296,
+  "note": "every frame"
+ },
+ "cutie_mask_encoder_r18_l1-3_per_call": {
+  "macs": 12242534400,
+  "flop": 24485068800,
+  "params": 2789056,
+  "note": "image+2 mask channels (approx.)"
+ },
+ "cutie_mask_encoder_per_frame_avg": {
+  "macs": 4815396864,
+  "flop": 9630793728,
+  "params": 0,
+  "note": "1.97 objects, every 5th frame"
+ },
+ "cutie_object_transformer_per_frame_est": {
+  "macs": 12783445606,
+  "flop": 25566891212,
+  "params": 0,
+  "note": "3 blocks per object, pixel FFN dominates (estimate)"
+ },
+ "sam2_fpn_neck_laterals": {
+  "macs": 3523215360,
+  "flop": 7046430720,
+  "params": 0,
+  "note": "1x1 convs from stages 1-4 to d=256 (scalp=1 drops the coarsest output, counted anyway)"
+ },
+ "sam2_memory_attention_per_object": {
+  "macs": 302803582976,
+  "flop": 605607165952,
+  "params": 0,
+  "note": "4 layers; self-attn 9.7, cross-attn 61.7, MLP 4.3 GMAC per layer; 28736 memory tokens"
+ }
+}

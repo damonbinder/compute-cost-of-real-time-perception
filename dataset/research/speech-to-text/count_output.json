@@ -1,0 +1,277 @@
+{
+ "QuartzNet 15x5": {
+  "macs_30s": 28270560000.0,
+  "mac_per_s": 942352000.0,
+  "params_M": 18.847069,
+  "published_GFLOPs_30s": 55.7,
+  "params_pub_M": 18.9
+ },
+ "Citrinet-256": {
+  "macs_30s": 8132622848.0,
+  "mac_per_s": 271087428.26666665,
+  "params_M": 9.708193,
+  "published_GFLOPs_30s": 16.8,
+  "params_pub_M": 9.8
+ },
+ "Citrinet-512": {
+  "macs_30s": 31145192192.0,
+  "mac_per_s": 1038173073.0666667,
+  "params_M": 36.384097,
+  "published_GFLOPs_30s": 63.1,
+  "params_pub_M": 36.5
+ },
+ "Citrinet-1024": {
+  "macs_30s": 122183741312.0,
+  "mac_per_s": 4072791377.0666666,
+  "params_M": 142.095889,
+  "published_GFLOPs_30s": 246.3,
+  "params_pub_M": 142.0
+ },
+ "DS-CNN (S)": {
+  "macs": 2664768.0,
+  "params": 22604,
+  "published_ops": 5400000.0
+ },
+ "DS-CNN (M)": {
+  "macs": 9655564.0,
+  "params": 135032,
+  "published_ops": 19800000.0
+ },
+ "DS-CNN (L)": {
+  "macs": 28069752.0,
+  "params": 410700,
+  "published_ops": 56900000.0
+ },
+ "Hello Edge DNN (S)": {
+  "macs": 79200.0,
+  "params": 79644,
+  "published_ops": 158800.0
+ },
+ "BC-ResNet-1": {
+  "macs": 2856260.0,
+  "params": 7392,
+  "published_mult": 3100000.0
+ },
+ "BC-ResNet-1.5": {
+  "macs": 5169150.0,
+  "params": 14394,
+  "published_mult": 5500000.0
+ },
+ "BC-ResNet-2": {
+  "macs": 8071880.0,
+  "params": 23604,
+  "published_mult": 8500000.0
+ },
+ "BC-ResNet-3": {
+  "macs": 15646860.0,
+  "params": 48648,
+  "published_mult": 16200000.0
+ },
+ "BC-ResNet-6": {
+  "macs": 52527960.0,
+  "params": 176772,
+  "published_mult": 53100000.0
+ },
+ "BC-ResNet-8": {
+  "macs": 88912160.0,
+  "params": 306348,
+  "published_mult": 89100000.0
+ },
+ "AST (Speech Commands V2)": {
+  "macs": 12835714560.0,
+  "params": 85395491,
+  "max_length": 128
+ },
+ "deepmorse CNN-LSTM-CTC": {
+  "conv_macs": 112328704.0,
+  "lstm_macs": 67108864.0,
+  "proj_macs": 1327104.0,
+  "total_macs": 180764672.0,
+  "out_shape": "(1, 256, 32, 1)"
+ },
+ "Conformer-CTC-S (Squeezeformer repro)": {
+  "macs_30s": 14658400224.0,
+  "published_GFLOPs_30s": 26.2,
+  "params_M": 8.697297,
+  "params_pub_M": 8.7,
+  "clean_mac_per_s": 379147529.84040064,
+  "other_mac_per_s": 370708955.9056371
+ },
+ "Conformer-CTC-M (Squeezeformer repro)": {
+  "macs_30s": 38961319424.0,
+  "published_GFLOPs_30s": 71.7,
+  "params_M": 27.303297,
+  "params_pub_M": 27.4,
+  "clean_mac_per_s": 1104058265.0307264,
+  "other_mac_per_s": 1089048029.3097012
+ },
+ "Conformer-CTC-L (Squeezeformer repro)": {
+  "macs_30s": 149059857408.0,
+  "published_GFLOPs_30s": 280.6,
+  "params_M": 121.372289,
+  "params_pub_M": 121.5,
+  "clean_mac_per_s": 4530454929.3649235,
+  "other_mac_per_s": 4496639076.973751
+ },
+ "Conformer (S) transducer": {
+  "enc_params_M": 8.680896,
+  "dec_params_M": 1.62304,
+  "pub_params_M": 10.3,
+  "clean_enc_mac_s": 378750660.0577197,
+  "clean_dec_mac_s": 13054113.223670151,
+  "other_enc_mac_s": 370313424.3110457,
+  "other_dec_mac_s": 13110829.06633618
+ },
+ "Conformer (M) transducer": {
+  "enc_params_M": 27.27424,
+  "dec_params_M": 5.16096,
+  "pub_params_M": 30.7,
+  "clean_enc_mac_s": 1103352718.7504048,
+  "clean_dec_mac_s": 33374163.990460195,
+  "other_enc_mac_s": 1088344862.0304272,
+  "other_dec_mac_s": 33571274.78792246
+ },
+ "Conformer (L) transducer": {
+  "enc_params_M": 114.998272,
+  "dec_params_M": 5.3248,
+  "pub_params_M": 118.8,
+  "clean_enc_mac_s": 4350788414.110078,
+  "clean_dec_mac_s": 37470163.990460195,
+  "other_enc_mac_s": 4318856275.562308,
+  "other_dec_mac_s": 37667274.78792246
+ },
+ "NeMo stt_en_conformer_ctc_large": {
+  "params_M": 121.831937,
+  "clean_mac_per_s": 4541923729.364923,
+  "other_mac_per_s": 4508107876.973751,
+  "coef_a": -4718592.0,
+  "coef_b": 42890880.0,
+  "coef_c": 2304.0
+ },
+ "Tuske2021 SWB-2k conformer encoder": {
+  "params_M": 101.150592,
+  "coef_a": -4063232.0,
+  "coef_b": 30371328.0,
+  "coef_c": 3072.0
+ },
+ "Tuske2021 SWB-300 conformer encoder": {
+  "params_M": 62.680192,
+  "coef_a": -2162688.0,
+  "coef_b": 20255552.0,
+  "coef_c": 1728.0
+ },
+ "Whisper tiny.en": {
+  "enc_macs_30s_window": 18494784000.0,
+  "enc_params_M": 8.208384,
+  "dec_params_M": 29.551872,
+  "cross_kv_macs": 1769472000.0,
+  "dec_check_fvcore": 2028510720.0,
+  "dec_check_formula": 2028011520.0,
+  "test-clean_enc_mac_s": 2729335746.093304,
+  "test-clean_dec_mac_s_greedy": 110781072.17474721,
+  "test-clean_tok_per_s": 2.9698011844183454,
+  "test-clean_mean_tok_cost": 32835085.48066433,
+  "test-other_enc_mac_s": 3097138833.4142427,
+  "test-other_dec_mac_s_greedy": 114045308.96199611,
+  "test-other_tok_per_s": 3.0152000082737094,
+  "test-other_mean_tok_cost": 32830957.006377436,
+  "mean_tok_cost_at_pos30": 32876544.0
+ },
+ "Whisper tiny": {
+  "enc_macs_30s_window": 18494784000.0,
+  "enc_params_M": 8.208384,
+  "dec_params_M": 29.552256,
+  "cross_kv_macs": 1769472000.0,
+  "dec_check_fvcore": 2028510720.0,
+  "dec_check_formula": 2028011520.0,
+  "test-clean_enc_mac_s": 2729335746.093304,
+  "test-clean_dec_mac_s_greedy": 121299612.82282457,
+  "test-clean_tok_per_s": 3.020385992544841,
+  "test-clean_mean_tok_cost": 32838510.98416233,
+  "test-other_enc_mac_s": 3097138833.4142427,
+  "test-other_dec_mac_s_greedy": 125323294.43615136,
+  "test-other_tok_per_s": 3.052694346176908,
+  "test-other_mean_tok_cost": 32833945.238306742,
+  "mean_tok_cost_at_pos30": 32876928.0
+ },
+ "Whisper base.en": {
+  "enc_macs_30s_window": 43733760000.0,
+  "enc_params_M": 20.590592,
+  "dec_params_M": 52.002816,
+  "cross_kv_macs": 4718592000.0,
+  "dec_check_fvcore": 5346744320.0,
+  "dec_check_formula": 5345771520.0,
+  "test-clean_enc_mac_s": 6525911254.570382,
+  "test-clean_dec_mac_s_greedy": 195339943.14886996,
+  "test-clean_tok_per_s": 2.9698011844183454,
+  "test-clean_mean_tok_cost": 57898010.96132866,
+  "test-other_enc_mac_s": 7405337800.186508,
+  "test-other_dec_mac_s_greedy": 201092367.81724426,
+  "test-other_tok_per_s": 3.0152000082737094,
+  "test-other_mean_tok_cost": 57889754.01275487,
+  "mean_tok_cost_at_pos30": 57980928.0
+ },
+ "Whisper small.en": {
+  "enc_macs_30s_window": 172225152000.0,
+  "enc_params_M": 88.154112,
+  "dec_params_M": 153.580032,
+  "cross_kv_macs": 21233664000.0,
+  "dec_check_fvcore": 23778647040.0,
+  "dec_check_formula": 23775805440.0,
+  "test-clean_enc_mac_s": 26056424766.134384,
+  "test-clean_dec_mac_s_greedy": 563072812.2694626,
+  "test-clean_tok_per_s": 2.9698011844183454,
+  "test-clean_mean_tok_cost": 166892624.883986,
+  "test-other_enc_mac_s": 29567767585.444073,
+  "test-other_dec_mac_s_greedy": 579650966.7970529,
+  "test-other_tok_per_s": 3.0152000082737094,
+  "test-other_mean_tok_cost": 166867854.03826463,
+  "mean_tok_cost_at_pos30": 167141376.0
+ },
+ "Whisper medium.en": {
+  "enc_macs_30s_window": 569409024000.0,
+  "enc_params_M": 307.216384,
+  "dec_params_M": 456.640512,
+  "cross_kv_macs": 75497472000.0,
+  "dec_check_fvcore": 84045598720.0,
+  "dec_check_formula": 84038123520.0,
+  "test-clean_enc_mac_s": 86860645286.98111,
+  "test-clean_dec_mac_s_greedy": 1619517040.2816403,
+  "test-clean_tok_per_s": 2.9698011844183454,
+  "test-clean_mean_tok_cost": 480018647.6906293,
+  "test-other_enc_mac_s": 98565915900.52489,
+  "test-other_dec_mac_s_greedy": 1667217365.6940722,
+  "test-other_tok_per_s": 3.0152000082737094,
+  "test-other_mean_tok_cost": 479952592.102039,
+  "mean_tok_cost_at_pos30": 480681984.0
+ },
+ "Whisper large-v2": {
+  "enc_macs_30s_window": 1136956800000.0,
+  "enc_params_M": 636.78464,
+  "dec_params_M": 906.52032,
+  "cross_kv_macs": 157286400000.0,
+  "dec_check_fvcore": 174469248000.0,
+  "dec_check_formula": 174456832000.0,
+  "test-clean_enc_mac_s": 174317982851.09433,
+  "test-clean_dec_mac_s_greedy": 3415992858.315462,
+  "test-clean_tok_per_s": 3.020385992544841,
+  "test-clean_mean_tok_cost": 924785466.2443287,
+  "test-other_enc_mac_s": 197808933848.95633,
+  "test-other_dec_mac_s_greedy": 3529332278.5415025,
+  "test-other_tok_per_s": 3.052694346176908,
+  "test-other_mean_tok_cost": 924663713.0215131,
+  "mean_tok_cost_at_pos30": 925809920.0
+ },
+ "wav2vec2 base-960h": {
+  "params_M": 94.39632,
+  "macs_10s": 74209885440.0,
+  "clean_mac_per_s": 7464021899.321023,
+  "other_mac_per_s": 7394934585.090801
+ },
+ "wav2vec2 large-960h-lv60-self": {
+  "params_M": 315.47152,
+  "macs_10s": 192232167424.0,
+  "clean_mac_per_s": 19335615601.810772,
+  "other_mac_per_s": 19150149573.97651
+ }
+}

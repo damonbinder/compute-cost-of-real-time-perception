@@ -1,0 +1,114 @@
+{
+ "dqn_nature": {
+  "macs": 9352192,
+  "params": 1693362
+ },
+ "distill_net1": {
+  "macs": 3159552,
+  "params": 427874
+ },
+ "distill_net2": {
+  "macs": 2185728,
+  "params": 113346
+ },
+ "distill_net3": {
+  "macs": 2134400,
+  "params": 61954
+ },
+ "distill_net3_params_nact3": 60979,
+ "dqn_params_nact3": 1685667,
+ "distill_net3_params_nact4": 61044,
+ "dqn_params_nact4": 1686180,
+ "distill_net3_params_nact6": 61174,
+ "dqn_params_nact6": 1687206,
+ "distill_net3_params_nact18": 61954,
+ "dqn_params_nact18": 1693362,
+ "apex_dueling": {
+  "macs": 10958336,
+  "params": 3300019
+ },
+ "rainbow": {
+  "macs": 11444736,
+  "params": 3787369
+ },
+ "impala_deep_atari": {
+  "macs": 54227712,
+  "params": 1094115,
+  "flat": 3872
+ },
+ "impala_deep_dmlab": {
+  "macs": 52270592,
+  "vision_macs": 51646464,
+  "params": 1586250,
+  "flat": 3456
+ },
+ "r2d2": {
+  "macs": 9559552,
+  "torso_macs": 5279744
+ },
+ "agent57": {
+  "macs": 36148480,
+  "q_nets": 19246080,
+  "embed": 5380096,
+  "rnd": 11362304,
+  "knn": 160000
+ },
+ "bbf": {
+  "macs": 836638720,
+  "flat": 15488,
+  "params": 35259145
+ },
+ "arnold": {
+  "macs": 31134720,
+  "action_net": 17468928,
+  "nav_net": 13665792,
+  "flat": 4608,
+  "action_conv": 4595712
+ },
+ "ftw": {
+  "macs": 15380352,
+  "vision": 12410880,
+  "recurrent_and_heads": 2969472
+ },
+ "csgo": {
+  "macs": 660730080,
+  "trunk": 224915680,
+  "convlstm": 434110464,
+  "dense": 1703936,
+  "feat_shape": [
+   112,
+   10,
+   18
+  ]
+ },
+ "gt7": {
+  "macs": 117745664,
+  "vision": 104857600,
+  "params": 16701508
+ },
+ "linesight": {
+  "macs": 222788864,
+  "conv": 17466624,
+  "float_ext": 112640,
+  "quantile_part": 205209600,
+  "conv_out": 5632,
+  "float_dim": 184
+ },
+ "vpt_2x": {
+  "macs": 7549343744,
+  "cnn": 7304380416,
+  "img_dense": 17301504,
+  "transformer": 205520896,
+  "heads": 22140928,
+  "flat": 65536,
+  "params": 246968832
+ },
+ "mgdt_200m": {
+  "macs_cached": 7832494080,
+  "macs_full_window": 31329976320
+ },
+ "six_neurons": {
+  "ops_per_drsc_iteration": 285600,
+  "network_macs": 900
+ }
+}

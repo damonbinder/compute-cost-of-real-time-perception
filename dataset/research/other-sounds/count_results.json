@@ -1,0 +1,167 @@
+{
+ "Piczak2015 LP segment (2x60x101), 50 classes": {
+  "macs": 50838480.0,
+  "params": 29334130,
+  "note": ""
+ },
+ "Piczak2015 LP segment (2x60x101), 10 classes": {
+  "macs": 50638480.0,
+  "params": 29134090,
+  "note": ""
+ },
+ "EnvNet-v2 one 66,650-sample crop, 50 classes": {
+  "macs": 1618835456.0,
+  "params": 101250130,
+  "note": ""
+ },
+ "EnvNet-v2 one 66,650-sample crop, 10 classes": {
+  "macs": 1618671616.0,
+  "params": 101086250,
+  "note": ""
+ },
+ "ACDNet one 30,225-sample crop, 50 classes": {
+  "macs": 544835868.0,
+  "params": 4735378,
+  "note": ""
+ },
+ "Micro-ACDNet one 30,225-sample crop, 50 classes": {
+  "macs": 14948056.0,
+  "params": 131474,
+  "note": ""
+ },
+ "ACDNet one 30,225-sample crop, 10 classes": {
+  "macs": 544668988.0,
+  "params": 4712378,
+  "note": ""
+ },
+ "Micro-ACDNet one 30,225-sample crop, 10 classes": {
+  "macs": 14946136.0,
+  "params": 129514,
+  "note": ""
+ },
+ "PANNs CNN14 10 s at 32 kHz, 527 classes": {
+  "macs": 20074314880.0,
+  "params": 80753615,
+  "note": ""
+ },
+ "PANNs CNN14 5 s at 32 kHz, 50 classes": {
+  "macs": 9969228416.0,
+  "params": 79776242,
+  "note": ""
+ },
+ "PANNs MobileNetV1 10 s at 32 kHz, 527 classes": {
+  "macs": 752537728.0,
+  "params": 4796303,
+  "note": ""
+ },
+ "PANNs MobileNetV1 5 s at 32 kHz, 50 classes": {
+  "macs": 374575744.0,
+  "params": 4307378,
+  "note": ""
+ },
+ "EfficientAT mn04 10 s (128x1000 mel), 527 classes": {
+  "macs": 120311424.0,
+  "params": 983599,
+  "note": ""
+ },
+ "EfficientAT mn04 5 s (128x500 mel), 50 classes": {
+  "macs": 60672768.0,
+  "params": 738898,
+  "note": ""
+ },
+ "EfficientAT mn04 10 s (128x1000 mel), 20 classes": {
+  "macs": 120051840.0,
+  "params": 723508,
+  "note": ""
+ },
+ "EfficientAT mn10 10 s (128x1000 mel), 527 classes": {
+  "macs": 563846848.0,
+  "params": 4876831,
+  "note": ""
+ },
+ "EfficientAT mn10 5 s (128x500 mel), 50 classes": {
+  "macs": 285170432.0,
+  "params": 4265794,
+  "note": ""
+ },
+ "EfficientAT mn10 10 s (128x1000 mel), 20 classes": {
+  "macs": 563197888.0,
+  "params": 4227364,
+  "note": ""
+ },
+ "AST AudioSet 10.24 s (1024 frames, 1212 patches)": {
+  "macs": 130513969152.0,
+  "params": null,
+  "note": "formula"
+ },
+ "AST ESC-50 5 s (512 frames, 600 patches)": {
+  "macs": 57928458240.0,
+  "params": null,
+  "note": "formula"
+ },
+ "BEATs AudioSet 10 s (496 patches)": {
+  "macs": 46759673856.0,
+  "params": null,
+  "note": "formula"
+ },
+ "BEATs ESC-50 5 s (248 patches)": {
+  "macs": 22246195200.0,
+  "params": null,
+  "note": "formula"
+ },
+ "Valenti2016 CNN one 3 s sequence (60x150)": {
+  "macs": 323727360.0,
+  "params": 838159,
+  "note": ""
+ },
+ "DCASE2016 baseline GMM per frame (15 classes x 16 diag comps x 60 dims)": {
+  "macs": 28800.0,
+  "params": null,
+  "note": "formula"
+ },
+ "Kiskin2017 mosquito CNN one 320 ms window (256x10)": {
+  "macs": 7403008.0,
+  "params": 6194370,
+  "note": ""
+ },
+ "Perch EfficientNet-B1 one 5 s window (1x500x160)": {
+  "macs": 939983360.0,
+  "params": 6512608,
+  "note": ""
+ },
+ "YAMNet one 0.96 s patch (96x64)": {
+  "macs": 69165056.0,
+  "params": 3718537,
+  "note": ""
+ },
+ "VGGish one 0.96 s patch (96x64)": {
+  "macs": 863895552.0,
+  "params": 72141184,
+  "note": ""
+ },
+ "McDonald2022 3-layer biGRU(60) + FC per frame (40 bins)": {
+  "macs": 175400.0,
+  "params": null,
+  "note": "formula"
+ },
+ "Dong2018 GTZAN CNN one 3 s segment (64x256)": {
+  "macs": 114596416.0,
+  "params": 463914,
+  "note": ""
+ },
+ "Zielinski2020 CNN one 7 s excerpt (4x150x349), last conv (1, 512, 5, 5)": {
+  "macs": 399328816.0,
+  "params": 8190755,
+  "note": "pooling assumed"
+ },
+ "Onsets&Frames (MAESTRO config) per frame": {
+  "macs": 60640704.0,
+  "params": null,
+  "note": "conv stack 1.3778e+07/frame, biLSTM(768->256) 2.0972e+06"
+ },
+ "Bock2020 conv front per frame": {
+  "macs": 97020.0,
+  "params": null,
+  "note": "front params 8640"
+ }
+}

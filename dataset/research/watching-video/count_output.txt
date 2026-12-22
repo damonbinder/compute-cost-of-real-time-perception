@@ -1,0 +1,39 @@
+ViT-B/16 check: fvcore 1.6867e+10  formula 1.7564e+10  ratio 1.0413
+CNN-M-2048 spatial 224                                  MACs/pass 1.4934e+09  params 67.56M  
+CNN-M-2048 temporal 224 (20ch)                          MACs/pass 2.4435e+09  params 67.64M  
+C3D 16x112x112 (to fc8, 487 classes)                    MACs/pass 3.8549e+10  params 79.99M  
+C3D 8x112x112 no last temporal pool (R3DCNN)            MACs/pass 1.9299e+10  params 78.10M  
+I3D RGB 250x224x224                                     MACs/pass 4.3541e+11  params 12.70M  
+I3D flow 250x224x224                                    MACs/pass 4.0099e+11  params 12.68M  
+I3D RGB 64x224x224                                      MACs/pass 1.1133e+11  params 12.70M  
+I3D RGB 64x224x224 (2000 classes, WLASL)                MACs/pass 1.1134e+11  params 14.34M  
+SlowFast 8x8 R50 at 256 (one view)                      MACs/pass 6.6068e+10  params 34.57M  
+X3D-XS 4x160 (center crop, one clip)                    MACs/pass 6.2615e+08  params 3.79M  
+X3D-XS 4x183 (3-crop view size)                         MACs/pass 8.6870e+08  params 3.79M  
+X3D-S 13x160 (center crop, one clip)                    MACs/pass 2.0308e+09  params 3.79M  
+X3D-S 13x183 (3-crop view size)                         MACs/pass 2.8191e+09  params 3.79M  
+X3D-M 16x224 (center crop, one clip)                    MACs/pass 4.8962e+09  params 3.79M  
+X3D-M 16x256 (3-crop view size)                         MACs/pass 6.3945e+09  params 3.79M  
+X3D-L 16x312 (center crop, one clip)                    MACs/pass 1.8928e+10  params 6.15M  
+X3D-L 16x357 (3-crop view size)                         MACs/pass 2.5588e+10  params 6.15M  
+VideoMAE ViT-B 16x224 (one view)                        MACs/pass 1.8034e+11  params -  
+VideoMAE ViT-L 16x224 (one view)                        MACs/pass 5.9683e+11  params -  
+VideoMAE ViT-H 16x224 (one view)                        MACs/pass 1.1910e+12  params -  
+TimeSformer ViT-B 8x224 divided (one view)              MACs/pass 1.9549e+11  params -  
+InternVideo2-6B 16x224 (one view, encoder only)         MACs/pass 2.9329e+13  params -  
+LipNet conv (75 frames)                                 MACs/pass 5.0268e+09  params 0.33M  
+LipNet total 75 frames                                  MACs/pass 5.3449e+09  params -  (GRUs+linear 3.181e+08)
+V2P per frame                                           MACs/pass 4.6575e+08  params 11.73M  (conv 4.189e+08, lstm+fc 4.682e+07)
+[W NNPACK.cpp:64] Could not initialize NNPACK! Reason: Unsupported hardware.
+WAS ConvNet per frame (estimated strides)               MACs/pass 3.5618e+08  params 8.49M  (+ encoder LSTM 1.835e+06 per frame)
+ResNeXt-101 3D 32x112x112 RGB                           MACs/pass 1.5357e+10  params 47.40M  
+ResNeXt-101 3D 32x112x112 depth                         MACs/pass 1.3469e+10  params 47.38M  
+ResNet-10 3D 8x112x112 depth (detector)                 MACs/pass 6.3623e+08  params 0.90M  
+XceptionNet 299                                         MACs/pass 8.3978e+09  params 20.81M  
+EfficientNet-B7 380                                     MACs/pass 1.5345e+10  params 63.79M  
+EfficientNet-B7 600 (check vs 37B in Tan & Le)          MACs/pass 3.8327e+10  params 66.35M  
+MTCNN P-Net pyramid on 960x540                          MACs/pass 6.4898e+08  params 0.01M  
+GoogLeNet 224                                           MACs/pass 1.5049e+09  params 6.62M  
+TrackNet II 9x360x640                                   MACs/pass 2.6918e+11  params 15.72M  
+GaitSet 30 frames 64x44                                 MACs/pass 3.2617e+09  params 2.60M  
+VSR ResNet-18 front-end per frame 88x88                 MACs/pass 3.1670e+08  params -  

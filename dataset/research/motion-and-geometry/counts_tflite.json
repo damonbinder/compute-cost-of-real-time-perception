@@ -1,0 +1,109 @@
+{
+ "hand_landmark_full": {
+  "macs": 330968800,
+  "flop": 661937600,
+  "params": 2696224,
+  "input": [
+   1,
+   224,
+   224,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 298095616,
+   "DEPTHWISE_CONV_2D": 32725728,
+   "FULLY_CONNECTED": 147456
+  }
+ },
+ "hand_landmark_lite": {
+  "macs": 145605824,
+  "flop": 291211648,
+  "params": 1000160,
+  "input": [
+   1,
+   224,
+   224,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 123909632,
+   "DEPTHWISE_CONV_2D": 21610176,
+   "FULLY_CONNECTED": 86016
+  }
+ },
+ "palm_detection_full": {
+  "macs": 337333248,
+  "flop": 674666496,
+  "params": 1122240,
+  "input": [
+   1,
+   192,
+   192,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 272130048,
+   "DEPTHWISE_CONV_2D": 65203200
+  }
+ },
+ "palm_detection_lite": {
+  "macs": 283170816,
+  "flop": 566341632,
+  "params": 951264,
+  "input": [
+   1,
+   192,
+   192,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 232022016,
+   "DEPTHWISE_CONV_2D": 51148800
+  }
+ },
+ "pose_detection": {
+  "macs": 429859360,
+  "flop": 859718720,
+  "params": 2943256,
+  "input": [
+   1,
+   224,
+   224,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 393859648,
+   "DEPTHWISE_CONV_2D": 35999712
+  }
+ },
+ "pose_landmark_full": {
+  "macs": 386148736,
+  "flop": 772297472,
+  "params": 3145240,
+  "input": [
+   1,
+   256,
+   256,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 330850432,
+   "DEPTHWISE_CONV_2D": 55298304
+  }
+ },
+ "pose_landmark_lite": {
+  "macs": 197822208,
+  "flop": 395644416,
+  "params": 1348464,
+  "input": [
+   1,
+   256,
+   256,
+   3
+  ],
+  "by_op": {
+   "CONV_2D": 156642048,
+   "DEPTHWISE_CONV_2D": 41180160
+  }
+ }
+}

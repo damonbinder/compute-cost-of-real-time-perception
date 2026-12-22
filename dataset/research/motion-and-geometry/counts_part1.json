@@ -1,0 +1,86 @@
+{
+ "siamfc_template_once": {
+  "macs": 460172064,
+  "flop": 920344128,
+  "params": 2334080,
+  "note": "exemplar branch 127x127, run once at initialisation"
+ },
+ "siamfc_per_frame_3scales": {
+  "macs": 8167095648,
+  "flop": 16334191296,
+  "params": 2334080,
+  "note": "3 search crops 255x255 + cross-correlation (7990272 MAC)"
+ },
+ "goturn_per_frame": {
+  "macs": 1440638016,
+  "flop": 2881276032,
+  "params": 113748740,
+  "note": "previous-frame crop and current search crop, both 227x227, conv1-5 each, 3xFC4096"
+ },
+ "ostrack256_vitb_noCE_backbone": {
+  "macs": 29255270400,
+  "flop": 58510540800,
+  "params": 85645056,
+  "note": "ViT-B backbone on 320 tokens, no candidate elimination, no box head (published total w/o CE 29.0 GMAC)"
+ },
+ "mixformerv2s_backbone_est": {
+  "macs": 4937441280,
+  "flop": 9874882560,
+  "params": 14777088,
+  "note": "4 layers d768 MLP1.0, 2x49 template + 196 search + 4 prediction tokens, full attention (upper bound)"
+ },
+ "megatrack_detnetF_one_image": {
+  "macs": 137090560,
+  "flop": 274181120,
+  "params": 1432776,
+  "note": "one 640x480 mono image (avg-pooled to 160x120 inside)"
+ },
+ "megatrack_keynetF_one_crop": {
+  "macs": 158811336,
+  "flop": 317622672,
+  "params": 1930685,
+  "note": "one 96x96 crop + 63-d keypoint vector"
+ },
+ "flownets_448x1024": {
+  "macs": 36838160128,
+  "flop": 73676320256,
+  "params": 38676506,
+  "note": "Sintel frame 436x1024 padded to 448x1024"
+ },
+ "flownets_384x1280": {
+  "macs": 39469457280,
+  "flop": 78938914560,
+  "params": 38676506,
+  "note": "KITTI frame 375x1242 padded to 384x1280"
+ },
+ "raft_large_sintel_440x1024_32it": {
+  "macs": 710493470720,
+  "flop": 1420986941440,
+  "params": 5257536,
+  "note": "(440, 1024) input pair, 32 GRU updates; all-pairs correlation counted as matmul"
+ },
+ "raft_large_kitti_376x1248_24it": {
+  "macs": 583549304832,
+  "flop": 1167098609664,
+  "params": 5257536,
+  "note": "(376, 1248) input pair, 24 GRU updates; all-pairs correlation counted as matmul"
+ },
+ "raft_small_sintel_440x1024_32it": {
+  "macs": 207878471680,
+  "flop": 415756943360,
+  "params": 990162,
+  "note": "(440, 1024) input pair, 32 GRU updates; all-pairs correlation counted as matmul"
+ },
+ "monodepth2_192x640": {
+  "macs": 8013496320,
+  "flop": 16026992640,
+  "params": 14842236,
+  "note": "ResNet-18 encoder + decoder, all 4 disparity scales"
+ },
+ "fastdepth_224": {
+  "macs": 736658944,
+  "flop": 1473317888,
+  "params": 3933088,
+  "note": "unpruned MobileNet-NNConv5(depthwise)-skip add; published 0.37 GMAC is after NetAdapt pruning"
+ }
+}

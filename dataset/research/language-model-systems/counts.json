@@ -1,0 +1,87 @@
+{
+ "formula_check": {
+  "fvcore_2layer_llama_macs": 362809344,
+  "formula_macs": 362807296,
+  "ratio": 1.0000056448699421
+ },
+ "vision_macs_per_image": {
+  "siglip_so400m_224": 109484310528,
+  "dinov2_L14_reg4_224": 82321784832,
+  "siglip_so400m_384_26layers": 320900714496,
+  "siglip_B16_512": 106904420352
+ },
+ "per_call_macs": {
+  "pi0_H50": {
+   "vision": 330264870912,
+   "prefix_llm": 1666248081408,
+   "expert_per_step": 19303407616,
+   "steps": 10,
+   "prefix_tokens": 816,
+   "total": 2189547028480
+  },
+  "pi0_ALOHA_H25": {
+   "vision": 330264870912,
+   "prefix_llm": 1666248081408,
+   "expert_per_step": 9791471616,
+   "steps": 10,
+   "prefix_tokens": 816,
+   "total": 2094427668480
+  },
+  "openvla_bridge": {
+   "vision": 191806095360,
+   "projector": 18270388224,
+   "prefill": 1797398200320,
+   "decode": 39295647744,
+   "lm_head": 919339008,
+   "tokens": 276,
+   "total": 2047689670656
+  },
+  "oft_fold_shirt": {
+   "vision_and_projector": 630229450752,
+   "film": 1368391680,
+   "llm": 7555597729792,
+   "action_head": 6712320000,
+   "tokens": 1138,
+   "total": 8193924726784
+  },
+  "oft_scoop": {
+   "vision_and_projector": 630229450752,
+   "film": 1368391680,
+   "llm": 7582697652224,
+   "action_head": 6712320000,
+   "tokens": 1142,
+   "total": 8221024649216
+  },
+  "oft_pot": {
+   "vision_and_projector": 630229450752,
+   "film": 1368391680,
+   "llm": 7569147166720,
+   "action_head": 6712320000,
+   "tokens": 1140,
+   "total": 8207474163712
+  },
+  "smolvla_so100": {
+   "vision": 215318790144,
+   "vlm": 22954106880,
+   "expert_per_step": 5396540800,
+   "prefix_tokens": 142,
+   "total": 292238310784
+  },
+  "llava_video_7b": {
+   "vision_and_projector": 21329576460288,
+   "prefill": 107213854003200,
+   "decode": 9253056512,
+   "lm_head": 1089994752,
+   "tokens": 13590,
+   "total": 128553773514752
+  },
+  "llava_video_72b": {
+   "vision_and_projector": 24108978143232,
+   "prefill": 1075235998924800,
+   "decode": 88026644480,
+   "lm_head": 2491416576,
+   "tokens": 13590,
+   "total": 1099435495129088
+  }
+ }
+}

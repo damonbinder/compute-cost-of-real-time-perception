@@ -1,0 +1,80 @@
+{
+ "yolox_s_640": {
+  "macs": 13257830400,
+  "flop": 26515660800,
+  "params": 8937682,
+  "note": "1 class (person) head, as in ByteTrack"
+ },
+ "yolox_x_800x1440": {
+  "macs": 395135280000,
+  "flop": 790270560000,
+  "params": 98995378,
+  "note": "1 class (person) head, as in ByteTrack"
+ },
+ "yolox_m_608x1088": {
+  "macs": 59169961728,
+  "flop": 118339923456,
+  "params": 25280754,
+  "note": "1 class (person) head, as in ByteTrack"
+ },
+ "yolox_s_608x1088": {
+  "macs": 21411396096,
+  "flop": 42822792192,
+  "params": 8937682,
+  "note": "1 class (person) head, as in ByteTrack"
+ },
+ "yolox_nano_608x1088": {
+  "macs": 1928862976,
+  "flop": 3857725952,
+  "params": 896754,
+  "note": "1 class (person) head, as in ByteTrack"
+ },
+ "frcnn_r101fpn_backbone_rpn_800x1422": {
+  "macs": 294564283904,
+  "flop": 589128567808,
+  "params": 60239065,
+  "note": "ResNet-101-FPN + RPN head on 800x1408 (1422 padded to a multiple of 32 would be 1440; 1408 used, within 2%)"
+ },
+ "frcnn_box_head_1000rois": {
+  "macs": 13893632000,
+  "flop": 27787264000,
+  "params": 13895680,
+  "note": "TwoMLPHead on 1000 RoIs (predictor 1024->2 classes negligible)"
+ },
+ "sam2_hiera_bplus_trunk_1024": {
+  "macs": 319047547392,
+  "flop": 638095094784,
+  "params": 68675712,
+  "note": "Hiera-B+ trunk only (no FPN neck, memory attention, decoder)"
+ },
+ "dpt_hybrid_384x384": {
+  "macs": 127614339072,
+  "flop": 255228678144,
+  "params": 122377985,
+  "note": "ViT-Hybrid (ResNet-50 stem + ViT-B) DPT at 384x384 (HF class fixes the hybrid input size)"
+ },
+ "depth_anything_v2_small_kitti_518x1708": {
+  "macs": 320771275008,
+  "flop": 641542550016,
+  "params": 24785089,
+  "note": "shorter side resized to 518, longer side to a multiple of 14"
+ },
+ "depth_anything_v2_small_nyu_518x686": {
+  "macs": 83732534400,
+  "flop": 167465068800,
+  "params": 24785089,
+  "note": "shorter side resized to 518, longer side to a multiple of 14"
+ },
+ "depth_anything_v2_large_kitti_518x1708": {
+  "macs": 2846883291392,
+  "flop": 5693766582784,
+  "params": 335315649,
+  "note": "shorter side resized to 518, longer side to a multiple of 14"
+ },
+ "depth_anything_v2_large_nyu_518x686": {
+  "macs": 903031272064,
+  "flop": 1806062544128,
+  "params": 335315649,
+  "note": "shorter side resized to 518, longer side to a multiple of 14"
+ }
+}

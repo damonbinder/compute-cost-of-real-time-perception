@@ -1,0 +1,148 @@
+{
+ "levine2016_visuomotor": {
+  "conv": 1086712512,
+  "expected_position": 760384,
+  "fc": 5720,
+  "conv_params": 86208,
+  "macs_per_pass": 1087478616,
+  "passes_per_s": 20
+ },
+ "levine2016_grasp": {
+  "image_tower_once": 4604411904,
+  "per_candidate": 183726464,
+  "candidates_per_step": 192,
+  "macs_per_pass": 39879892992,
+  "macs_if_whole_net_per_candidate": 919322566656,
+  "passes_per_s": 3.5
+ },
+ "qtopt_per_step": {
+  "image_tower_once": 4219441152,
+  "per_candidate": 183726464,
+  "candidates": 128,
+  "macs_per_step": 27736428544
+ },
+ "dexnet2_per_grasp_plan": {
+  "gqcnn_macs": 144787472,
+  "candidates": 1000,
+  "macs_per_plan": 144787472000
+ },
+ "dactyl_vision": {
+  "tower_macs_per_camera": 446073344,
+  "cameras": 3,
+  "head": 50048,
+  "policy": 3280896,
+  "vision_macs_per_pass": 1338270080,
+  "macs_per_pass": 1341550976,
+  "passes_per_s": 12
+ },
+ "tossingbot": {
+  "perception": 8728473600,
+  "grasp": 5019033600,
+  "throw": 5017420800,
+  "feature_map": [
+   45,
+   35
+  ],
+  "rotations": 16,
+  "macs_per_pass": 300238848000,
+  "passes_per_s": 0.1688888888888889
+ },
+ "act_aloha": {
+  "backbones": 44413747200,
+  "input_proj": 314579968,
+  "encoder": 26714324992,
+  "decoder": 8739397632,
+  "head": 716800,
+  "total": 80182766592,
+  "resnet18_480x640": 11103436800,
+  "passes_per_s": 50
+ },
+ "mobile_aloha_act": {
+  "backbones": 33310310400,
+  "input_proj": 235936768,
+  "encoder": 18938478592,
+  "decoder": 5143462912,
+  "head": 368640,
+  "total": 57628557312,
+  "passes_per_s": 1.5625
+ },
+ "diffusion_policy": {
+  "resnet18_216x288": 2286194688,
+  "unet_pusht": 321896448,
+  "unet_pusht_params": 92369282,
+  "unet_6dof": 322183168,
+  "macs_per_call_pusht": 14295121920,
+  "macs_per_call_6dof": 14299709440,
+  "calls_per_s_pusht": 1.6666666666666667,
+  "calls_per_s_ta8": 1.25
+ },
+ "umi": {
+  "vit_b16_clip_224": 17563060224,
+  "unet_cup": 315015168,
+  "unet_dish": 337952768,
+  "macs_per_call_cup": 40166363136,
+  "macs_per_call_dish": 75659485184,
+  "calls_per_s": 0.8333333333333334
+ },
+ "aloha_unleashed": {
+  "resnet50_480x640": 25023283200,
+  "encoder": 130323007488,
+  "decoder_step": 11554265088,
+  "decoder_step_kv_cached": 3053721600,
+  "macs_per_call": 808129394688,
+  "macs_per_call_kv_cached": 391602763776,
+  "calls_per_s": 1.0
+ },
+ "rt1": {
+  "efficientnet_b3_300": 1825605392,
+  "film_tokenlearner": 79052800,
+  "transformer": 949748736.0,
+  "macs_per_pass": 2854406928.0,
+  "passes_per_s": 3
+ },
+ "srt_h": {
+  "swin_t_224": 4489798656,
+  "hl_decoder": 1055522304,
+  "hl_macs_per_pass": 45953508864,
+  "hl_passes_per_s": 0.3333333333333333,
+  "efficientnet_b3_224": 961172240,
+  "ll_transformer": 5458657280,
+  "distilbert": 339738624,
+  "ll_macs_per_pass": 8681912624,
+  "ll_passes_per_s": 1.5,
+  "macs_per_s": 28340705224.0
+ },
+ "table_tennis": {
+  "detector_macs_per_frame_pair": 2013265920,
+  "detector_passes_per_s": 125,
+  "llc_macs_per_call": 54272,
+  "llc_calls_per_s": 50,
+  "macs_per_s": 251660953600
+ },
+ "extreme_parkour": {
+  "depth_cnn": 29548096,
+  "depth_rnn": 867968,
+  "depth_passes_per_s": 10,
+  "actor": 266596,
+  "actor_passes_per_s": 50,
+  "macs_per_s": 317490440
+ },
+ "robot_parkour": {
+  "depth_cnn": 6299904,
+  "depth_passes_per_s": 10,
+  "policy": 628224,
+  "policy_passes_per_s": 50,
+  "macs_per_s": 94410240
+ },
+ "robot_soccer": {
+  "conv": 2401920,
+  "flat": 320,
+  "rest": 205824,
+  "macs_per_pass": 2607744,
+  "passes_per_s": 40
+ },
+ "anymal_perceptive": {
+  "macs_per_pass": 255122,
+  "passes_per_s": 50
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "ggcnn": {
+  "mac": 527800000,
+  "params": 62420
+ },
+ "fcgqcnn": {
+  "mac_per_depth_bin": 6763601280,
+  "depth_bins": 16,
+  "mac": 108217620480,
+  "output_map": [
+   1,
+   32,
+   73,
+   106
+  ],
+  "grasps_evaluated": 1980928,
+  "params": 633200
+ },
+ "dexnet4": {
+  "mac_per_eval": 72445200,
+  "evals_per_grasp": 670,
+  "mac": 48538284000,
+  "params": 631410
+ },
+ "maskrcnn_r101": {
+  "input": [
+   750,
+   1333
+  ],
+  "mac_backbone_fpn_rpn": 269922014208,
+  "mac_box_head": 13903872000,
+  "mac_mask_head_per_det": 514203648,
+  "note": "mask head counted for 10 detections in the row"
+ },
+ "grounding_dino_t": {
+  "input": [
+   750,
+   1333
+  ],
+  "mac": 381060370432,
+  "params": 172249090,
+  "backbone": "swin"
+ },
+ "sam_mask_decoder": {
+  "mac_per_box": 1794761728
+ },
+ "fcn8s_500": {
+  "mac": 180930538752
+ },
+ "fcn_alexnet_500": {
+  "mac": 20977517856
+ },
+ "yolov3_320": {
+  "mac_coco_head": 19486412800,
+  "mac_1class": 19316531200
+ },
+ "darknet19_224": {
+  "mac": 2741014528
+ },
+ "refinenet101_480x640": {
+  "mac_trunk": 47751168000,
+  "mac_decoder": 216627609600
+ }
+}

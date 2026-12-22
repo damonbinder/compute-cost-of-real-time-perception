@@ -1,0 +1,6 @@
+videos in original key: 290  in UCF-R: 290  missing from UCF-R: []
+frames: 1111933  key-anomalous: 84331 (7.58%)  UCF-R-anomalous: 190753 (17.16%)
+TPR (key-anomalous frames UCF-R also marks) = 80713/84331 = 0.9571
+TNR (key-normal frames UCF-R also leaves normal) = 917562/1027602 = 0.8929
+AUC of UCF-R labels against the original key = (TPR+TNR)/2 = 92.50%
+anomalous videos only: TPR=0.9571 TNR=0.7093 AUC=83.32%

@@ -1,0 +1,177 @@
+{
+ "Giusti 2016 trail DNN 3x101x101 (Fig. 5 sizes)": {
+  "mac": 57125464,
+  "flop": 114250928,
+  "note": ""
+ },
+ "DroNet 200x200x1": {
+  "mac": 41103104,
+  "flop": 82206208,
+  "note": ""
+ },
+ "PULP-DroNet 200x200x1 (2x2 pool)": {
+  "mac": 41103104,
+  "flop": 82206208,
+  "note": ""
+ },
+ "Deep Drone Racing 200x300x3 (3 outputs)": {
+  "mac": 84243968,
+  "flop": 168487936,
+  "note": ""
+ },
+ "TrailNet ResNet-18 3x180x320": {
+  "mac": 2161114112,
+  "flop": 4322228224,
+  "note": ""
+ },
+ "Gandhi 2017 AlexNet (torchvision) one crop 227": {
+  "mac": 712688640,
+  "flop": 1425377280,
+  "note": ""
+ },
+ "Gandhi 2017 three crops per decision": {
+  "mac": 2138065920,
+  "flop": 4276131840,
+  "note": ""
+ },
+ "MonoRace GateNet f=4 3x384x384": {
+  "mac": 3699376128,
+  "flop": 7398752256,
+  "note": ""
+ },
+ "MonoRace GateNet f=4 1x384x384 (if greyscale)": {
+  "mac": 3656908800,
+  "flop": 7313817600,
+  "note": ""
+ },
+ "MonoRace G&CNet 24-64-64-64-4 (input size estimated)": {
+  "mac": 9984,
+  "flop": 19968,
+  "note": ""
+ },
+ "Swift U-Net, halving resolution per level": {
+  "mac": 739722240,
+  "flop": 1479444480,
+  "note": ""
+ },
+ "Swift U-Net, constant resolution": {
+  "mac": 12491292672,
+  "flop": 24982585344,
+  "note": ""
+ },
+ "Swift policy MLP 31-128-128-4": {
+  "mac": 20864,
+  "flop": 41728,
+  "note": ""
+ },
+ "Wild 2021 code: MobileNet v1 3x224x224 backbone": {
+  "mac": 567716352,
+  "flop": 1135432704,
+  "note": ""
+ },
+ "Wild 2021 code: heads (resize, merge, state, plan)": {
+  "mac": 8165440,
+  "flop": 16330880,
+  "note": ""
+ },
+ "Wild 2021 paper: MobileNet-V3 Large features 3x480x640": {
+  "mac": 1360512000,
+  "flop": 2721024000,
+  "note": ""
+ },
+ "DiffPhys CNN on 1x12x16 depth (no padding assumed)": {
+  "mac": 9747072,
+  "flop": 19494144,
+  "note": ""
+ },
+ "DiffPhys state projection + GRU(192) + head": {
+  "mac": 224256,
+  "flop": 448512,
+  "note": ""
+ },
+ "Banino grid cell agent, 84x84 input, per step": {
+  "mac": 46939264,
+  "flop": 93878528,
+  "note": "CNN alone 2.25e+07 MAC"
+ },
+ "Banino grid cell agent, 64x64 input, per step": {
+  "mac": 25087744,
+  "flop": 50175488,
+  "note": "CNN alone 1.16e+07 MAC"
+ },
+ "DD-PPO depth ResNet50 (half width) encoder": {
+  "mac": 359428096,
+  "flop": 718856192,
+  "note": ""
+ },
+ "DD-PPO RGB SE-ResNeXt50 (half width) encoder": {
+  "mac": 831567872,
+  "flop": 1663135744,
+  "note": ""
+ },
+ "DD-PPO 2-layer LSTM 512 + heads": {
+  "mac": 4327936,
+  "flop": 8655872,
+  "note": ""
+ },
+ "PIRLNav ResNet50 (baseplanes 32) 3x256x256 encoder": {
+  "mac": 1432469504,
+  "flop": 2864939008,
+  "note": ""
+ },
+ "PIRLNav 2-layer GRU 2048 + heads": {
+  "mac": 51132416,
+  "flop": 102264832,
+  "note": ""
+ },
+ "Habitat-Web RGB ResNet18 encoder 480x640 (pooled)": {
+  "mac": 765002240,
+  "flop": 1530004480,
+  "note": ""
+ },
+ "Habitat-Web depth ResNet50 encoder 480x640 (pooled)": {
+  "mac": 1629821440,
+  "flop": 3259642880,
+  "note": ""
+ },
+ "Habitat-Web RedNet RGB-D 480x640": {
+  "mac": 91537612800,
+  "flop": 183075225600,
+  "note": ""
+ },
+ "Habitat-Web 2-layer GRU 512 + heads (input size approx.)": {
+  "mac": 4084736,
+  "flop": 8169472,
+  "note": ""
+ },
+ "Habitat-Web ObjectNav total per step": {
+  "mac": 93936521216,
+  "flop": 187873042432,
+  "note": ""
+ },
+ "Zhu 2017 ResNet-50 224x224 (one new frame per step)": {
+  "mac": 4109464576,
+  "flop": 8218929152,
+  "note": ""
+ },
+ "Zhu 2017 fully connected layers per step": {
+  "mac": 4983296,
+  "flop": 9966592,
+  "note": ""
+ },
+ "PoseNet GoogLeNet 224x224 (single crop)": {
+  "mac": 1503861856,
+  "flop": 3007723712,
+  "note": ""
+ },
+ "DeepVO CNN on stacked pair 6x384x1280": {
+  "mac": 29050798080,
+  "flop": 58101596160,
+  "note": ""
+ },
+ "DeepVO 2-layer LSTM 1000 + pose head": {
+  "mac": 503526000,
+  "flop": 1007052000,
+  "note": ""
+ }
+}
